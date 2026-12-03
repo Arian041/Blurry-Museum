@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mémoire 2046</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mémoire 2046</h1>
+    <p>Vos souvenirs du futur s'effacent. Restaurez les œuvres du musée.</p>
+    <label for="progression">Mémoire restaurée : <span id="compteur"></span></label>
+    <progress id="progression" value="0"></progress>
+    <button type="button" id="tout">Tout révéler</button>
+    <button type="button" id="reset">Recommencer</button>
+  </header>
+
+  <main id="musee"></main>
+
+  <section id="certificat" role="status" hidden>
+    <h2>Gardien de la mémoire</h2>
+    <p>Toutes les œuvres sont restaurées. À vous de construire cet avenir.</p>
+  </section>
+
+  <!-- L'ordre compte : les données d'abord, le code ensuite -->
+  <script src="oeuvres.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

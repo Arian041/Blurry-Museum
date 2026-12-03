@@ -1,0 +1,20 @@
+body { margin: 0 auto; max-width: 960px; padding: 1rem;
+       font-family: system-ui, sans-serif; line-height: 1.5;
+       background: #0f1b3d; color: #f4f4f8; }
+h1, h2 { color: #ffd966; }
+progress { width: 100%; display: block; margin-bottom: .5rem; }
+
+.salle { display: grid; gap: 1rem;
+         grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.carte { background: #1d2b57; border-radius: 12px; padding: 1rem; }
+
+button { font: inherit; cursor: pointer; padding: .4rem .8rem; margin: .2rem;
+         border: 0; border-radius: 6px; background: #ffd966; color: #111; }
+button:focus-visible { outline: 3px solid white; outline-offset: 2px; }
+
+/* Œuvre effacée / restaurée */
+.texte { filter: blur(6px); user-select: none; transition: filter 1s; }
+.restauree .texte { filter: none; user-select: auto; }
+.restauree .quiz, .carte:not(.restauree) .ecouter { display: none; }
+
+@media (prefers-reduced-motion: reduce) { .texte { transition: none; } }
